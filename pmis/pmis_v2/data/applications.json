@@ -1,0 +1,16 @@
+[
+  {
+    "username": "user1",
+    "internship_title": "Client Servicing Intern",
+    "company": "Axis Bank",
+    "location": "Chennai, Tamil Nadu",
+    "date": "2026-04-10"
+  },
+  {
+    "username": "user1",
+    "internship_title": "Python Development",
+    "company": "CyberFrat",
+    "location": "Unknown",
+    "date": "2026-04-10"
+  }
+]
