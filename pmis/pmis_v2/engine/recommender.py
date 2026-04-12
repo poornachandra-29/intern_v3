@@ -5,7 +5,7 @@ from engine.ml_engine   import ml_score
 
 log = logging.getLogger(__name__)
 MIN_SCORE  = 25
-MAX_RESULTS = 5
+MAX_RESULTS = 10
 
 def recommend(candidate, internships, embeddings=None):
     if not internships:

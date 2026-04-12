@@ -1150,6 +1150,2006 @@
     "link": "https://pminternship.mca.gov.in"
   },
   {
+    "id": "P26_IOCL_01",
+    "company": "INDIAN OIL CORPORATION LIMITED",
+    "sector": "Oil, Gas & Energy",
+    "role": "Retail Sales Assistant Intern",
+    "location": "Bangalore, KARNATAKA",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Retail Operations",
+      "Customer Relationship Management",
+      "Digital Payments",
+      "Inventory Tracking"
+    ],
+    "openings": 12,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⛽",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_SIEM_41",
+    "company": "SIEMENS LIMITED",
+    "sector": "Industrial Automation",
+    "role": "Smart Factory Intern",
+    "location": "Mumbai, MAHARASHTRA",
+    "min_qualification": "Diploma",
+    "course": "Electrical/Electronics",
+    "skills_required": [
+      "PLC Programming",
+      "Industrial Networking",
+      "SCADA Systems",
+      "Hardware Troubleshooting"
+    ],
+    "openings": 5,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⚙️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_BPCL_42",
+    "company": "BHARAT PETROLEUM (BPCL)",
+    "sector": "Oil, Gas & Energy",
+    "role": "Terminal Management Intern",
+    "location": "Kochi, KERALA",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Operations Management",
+      "Safety Compliance",
+      "Inventory Auditing",
+      "Vendor Coordination"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⛽",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_TITN_43",
+    "company": "TITAN COMPANY LIMITED",
+    "sector": "Retail & Consumer Durables",
+    "role": "Visual Merchandising Intern",
+    "location": "Hosur, TAMIL NADU",
+    "min_qualification": "Graduation",
+    "course": "Fine Arts/Design",
+    "skills_required": [
+      "Store Aesthetics",
+      "Color Theory",
+      "Display Planning",
+      "Product Presentation"
+    ],
+    "openings": 8,
+    "stipend": 9000,
+    "duration": 6,
+    "logo": "⌚",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HDFC_44",
+    "company": "HDFC LIFE",
+    "sector": "Insurance",
+    "role": "Customer Retention Intern",
+    "location": "Chandigarh, PUNJAB",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Negotiation",
+      "Conflict Resolution",
+      "Communication",
+      "Data Entry"
+    ],
+    "openings": 20,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🛡️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_LODA_45",
+    "company": "LODHA GROUP",
+    "sector": "Real Estate",
+    "role": "Hospitality & Concierge Intern",
+    "location": "Mumbai, MAHARASHTRA",
+    "min_qualification": "Graduation",
+    "course": "Hotel Management",
+    "skills_required": [
+      "Guest Relations",
+      "Luxury Standards",
+      "Problem Solving",
+      "Multi-tasking"
+    ],
+    "openings": 15,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏙️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_EXID_46",
+    "company": "EXIDE INDUSTRIES",
+    "sector": "Electronics & Electrical",
+    "role": "Battery Testing Intern",
+    "location": "Haldia, WEST BENGAL",
+    "min_qualification": "ITI",
+    "course": "Electrician",
+    "skills_required": [
+      "Charge-Discharge Testing",
+      "Quality Reporting",
+      "Electrical Measuring Tools",
+      "Safety Protocols"
+    ],
+    "openings": 12,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🔋",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_ASOK_47",
+    "company": "ASHOK LEYLAND",
+    "sector": "Automotive",
+    "role": "Engine Assembly Intern",
+    "location": "Pantnagar, UTTARAKHAND",
+    "min_qualification": "ITI",
+    "course": "Mechanic Motor Vehicle",
+    "skills_required": [
+      "Engine Diagnostics",
+      "Torque Application",
+      "Quality Checkpoints",
+      "Industrial Discipline"
+    ],
+    "openings": 40,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🚛",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_DEUT_48",
+    "company": "DEUTSCHE BANK",
+    "sector": "Banking & Financial Services",
+    "role": "Finance Operations Intern",
+    "location": "Pune, MAHARASHTRA",
+    "min_qualification": "Graduation",
+    "course": "B.Com/BBA Finance",
+    "skills_required": [
+      "Financial Reporting",
+      "KYC Analysis",
+      "MS Excel Advanced",
+      "Global Banking Compliance"
+    ],
+    "openings": 25,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏦",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_ICIC_49",
+    "company": "ICICI SECURITIES",
+    "sector": "Financial Services",
+    "role": "Equity Research Intern",
+    "location": "Mumbai, MAHARASHTRA",
+    "min_qualification": "Post Graduation",
+    "course": "M.Com/MBA Finance",
+    "skills_required": [
+      "Market Analysis",
+      "Stock Valuation",
+      "Report Writing",
+      "Financial Modeling"
+    ],
+    "openings": 5,
+    "stipend": 9000,
+    "duration": 6,
+    "logo": "📈",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_MARI_50",
+    "company": "MARICO LIMITED",
+    "sector": "FMCG",
+    "role": "Quality Assurance Intern",
+    "location": "Guwahati, ASSAM",
+    "min_qualification": "Graduation",
+    "course": "B.Sc Chemistry/Microbiology",
+    "skills_required": [
+      "Lab Testing",
+      "GMP Compliance",
+      "Batch Monitoring",
+      "Documentation"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🧴",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HALD_51",
+    "company": "HALDIRAM SNACKS",
+    "sector": "Food Processing",
+    "role": "Food Technologist Intern",
+    "location": "Noida, UTTAR PRADESH",
+    "min_qualification": "Graduation",
+    "course": "B.Tech Food Technology",
+    "skills_required": [
+      "Recipe Standardization",
+      "Quality Parameters",
+      "HACCP Awareness",
+      "Sensory Evaluation"
+    ],
+    "openings": 6,
+    "stipend": 9000,
+    "duration": 9,
+    "logo": "🥘",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HCLT_52",
+    "company": "HCL TECHNOLOGIES",
+    "sector": "IT & Software Development",
+    "role": "IT Helpdesk Intern",
+    "location": "Chennai, TAMIL NADU",
+    "min_qualification": "Graduation",
+    "course": "B.Sc/BCA",
+    "skills_required": [
+      "Technical Support",
+      "Active Directory",
+      "OS Installation",
+      "Communication"
+    ],
+    "openings": 30,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "💻",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_PNBH_53",
+    "company": "PNB HOUSING FINANCE",
+    "sector": "Financial Services",
+    "role": "Loan Documentation Intern",
+    "location": "Ahmedabad, GUJARAT",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Mortgage Knowledge",
+      "Document Verification",
+      "Customer Interaction",
+      "Data Entry"
+    ],
+    "openings": 12,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏠",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HERO_54",
+    "company": "HERO MOTOCORP",
+    "sector": "Automotive",
+    "role": "Paints & Coating Intern",
+    "location": "Dharuhera, HARYANA",
+    "min_qualification": "ITI",
+    "course": "Painter (General)",
+    "skills_required": [
+      "Surface Preparation",
+      "Spray Painting",
+      "Defect Analysis",
+      "Safety Standards"
+    ],
+    "openings": 20,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏍️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_NPCI_55",
+    "company": "NPCI",
+    "sector": "Fintech",
+    "role": "UPI Operations Intern",
+    "location": "Hyderabad, TELANGANA",
+    "min_qualification": "Graduation",
+    "course": "BCA/BBA",
+    "skills_required": [
+      "Digital Payments Architecture",
+      "Transaction Monitoring",
+      "Communication",
+      "Analytical Thinking"
+    ],
+    "openings": 15,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "📲",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_ABCL_56",
+    "company": "ADITYA BIRLA CAPITAL",
+    "sector": "Banking & Financial Services",
+    "role": "Mutual Fund Operations",
+    "location": "Mumbai, MAHARASHTRA",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Compliance Knowledge",
+      "Data Management",
+      "Asset Management Basics",
+      "Investor Support"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "💰",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_PERS_57",
+    "company": "PERSISTENT SYSTEMS",
+    "sector": "IT & Software Development",
+    "role": "Software Testing Intern",
+    "location": "Nagpur, MAHARASHTRA",
+    "min_qualification": "Graduation",
+    "course": "B.E./B.Tech",
+    "skills_required": [
+      "Manual Testing",
+      "Test Case Design",
+      "SDLC Knowledge",
+      "Bug Reporting"
+    ],
+    "openings": 8,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🧪",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_INGR_58",
+    "company": "INGRAM MICRO",
+    "sector": "IT Services",
+    "role": "E-commerce Support Intern",
+    "location": "Noida, UTTAR PRADESH",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Platform Management",
+      "Client Communication",
+      "Inventory Analysis",
+      "Reporting"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 6,
+    "logo": "🛒",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_MAXL_59",
+    "company": "MAX LIFE INSURANCE",
+    "sector": "Insurance",
+    "role": "Tele-Sales Intern",
+    "location": "Gurgaon, HARYANA",
+    "min_qualification": "12th",
+    "course": "Any",
+    "skills_required": [
+      "Convincing Skills",
+      "Communication",
+      "Networking",
+      "Product Pitching"
+    ],
+    "openings": 50,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "📞",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_SUMI_60",
+    "company": "SUMITOMO CHEMICAL",
+    "sector": "Agro-Chemicals",
+    "role": "Lab Analysis Intern",
+    "location": "Bhavnagar, GUJARAT",
+    "min_qualification": "Graduation",
+    "course": "B.Sc Chemistry",
+    "skills_required": [
+      "Chemical Handling",
+      "Instrument Calibration",
+      "Safety Protocols",
+      "Observation Skills"
+    ],
+    "openings": 5,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🧪",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_PGCIL_61",
+    "company": "POWER GRID CORPORATION OF INDIA",
+    "sector": "Oil, Gas & Energy",
+    "role": "Substation Operations Intern",
+    "location": "Gurgaon, HARYANA",
+    "min_qualification": "Diploma",
+    "course": "Electrical Engineering",
+    "skills_required": [
+      "High Voltage Equipment",
+      "Switchgear Maintenance",
+      "Safety Earthing",
+      "Load Monitoring"
+    ],
+    "openings": 15,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⚡",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_TITN_62",
+    "company": "TITAN COMPANY LIMITED",
+    "sector": "Retail",
+    "role": "Store Operations Intern",
+    "location": "Chennai, TAMIL NADU",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Inventory Management",
+      "Customer Experience",
+      "Point of Sale (POS)",
+      "Product Knowledge"
+    ],
+    "openings": 20,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⌚",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_VEDA_63",
+    "company": "VEDANTA LIMITED",
+    "sector": "Metals & Mining",
+    "role": "Smelter Operations Assistant",
+    "location": "Jharsuguda, ODISHA",
+    "min_qualification": "ITI",
+    "course": "Fitter/Electrician",
+    "skills_required": [
+      "Industrial Safety",
+      "Equipment Handling",
+      "Process Control",
+      "Technical Reporting"
+    ],
+    "openings": 30,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⛏️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_BAJA_64",
+    "company": "BAJAJ FINANCE LIMITED",
+    "sector": "Financial Services",
+    "role": "Credit Processing Intern",
+    "location": "Pune, MAHARASHTRA",
+    "min_qualification": "Graduation",
+    "course": "B.Com/BBA",
+    "skills_required": [
+      "Credit Appraisal",
+      "Document Verification",
+      "Financial Literacy",
+      "Analytical Thinking"
+    ],
+    "openings": 40,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "💰",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_SUNP_65",
+    "company": "SUN PHARMA",
+    "sector": "Pharma",
+    "role": "Lab Quality Control",
+    "location": "Sikkim, SIKKIM",
+    "min_qualification": "Graduation",
+    "course": "B.Sc Chemistry",
+    "skills_required": [
+      "Chemical Analysis",
+      "GLP Standards",
+      "Spectroscopy",
+      "Sample Management"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🧪",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_ADAN_66",
+    "company": "ADANI PORTS & SEZ",
+    "sector": "Infrastructure",
+    "role": "Port Logistics Intern",
+    "location": "Mundra, GUJARAT",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Supply Chain",
+      "Vessel Coordination",
+      "Warehouse Management",
+      "Safety Systems"
+    ],
+    "openings": 25,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⚓",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_LTTS_67",
+    "company": "L&T TECHNOLOGY SERVICES",
+    "sector": "IT & Software Development",
+    "role": "Embedded Systems Intern",
+    "location": "Mysuru, KARNATAKA",
+    "min_qualification": "Graduation",
+    "course": "B.E./B.Tech",
+    "skills_required": [
+      "C Programming",
+      "Microcontrollers",
+      "PCB Design",
+      "Debugging"
+    ],
+    "openings": 12,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "📟",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_TATA_68",
+    "company": "TATA CHEMICALS",
+    "sector": "Chemical Industry",
+    "role": "Plant Maintenance Intern",
+    "location": "Mithapur, GUJARAT",
+    "min_qualification": "Diploma",
+    "course": "Mechanical Engineering",
+    "skills_required": [
+      "Preventive Maintenance",
+      "Pumps & Valves",
+      "Industrial Safety",
+      "Blueprint Reading"
+    ],
+    "openings": 8,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⚗️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HIND_69",
+    "company": "HINDUSTAN ZINC",
+    "sector": "Metals & Mining",
+    "role": "Mining Engineering Assistant",
+    "location": "Udaipur, RAJASTHAN",
+    "min_qualification": "Diploma",
+    "course": "Mining Engineering",
+    "skills_required": [
+      "Underground Safety",
+      "Surveying",
+      "Geological Mapping",
+      "Blasting Basics"
+    ],
+    "openings": 15,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⛏️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_RELI_70",
+    "company": "RELIANCE JIO",
+    "sector": "Telecom",
+    "role": "Network Field Engineer",
+    "location": "Patna, BIHAR",
+    "min_qualification": "ITI",
+    "course": "Electronic Mechanic",
+    "skills_required": [
+      "Fiber Splicing",
+      "Tower Maintenance",
+      "Signal Testing",
+      "Technical Support"
+    ],
+    "openings": 50,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "📶",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_GAIL_71",
+    "company": "GAIL (INDIA) LIMITED",
+    "sector": "Oil, Gas & Energy",
+    "role": "Pipeline Operations Intern",
+    "location": "Agra, UTTAR PRADESH",
+    "min_qualification": "Diploma",
+    "course": "Chemical/Mechanical",
+    "skills_required": [
+      "Gas Metering",
+      "Pipeline Integrity",
+      "Safety Audits",
+      "SCADA Monitoring"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⛽",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_COGN_72",
+    "company": "COGNIZANT",
+    "sector": "IT & Software Development",
+    "role": "Business Process Intern",
+    "location": "Coimbatore, TAMIL NADU",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Data Analysis",
+      "Communication",
+      "Workplace Ethics",
+      "MS Office"
+    ],
+    "openings": 35,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "📂",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_IDFC_73",
+    "company": "IDFC FIRST BANK",
+    "sector": "Banking",
+    "role": "Rural Banking Intern",
+    "location": "Salem, TAMIL NADU",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Financial Inclusion",
+      "Customer Interaction",
+      "Product Awareness",
+      "Field Work"
+    ],
+    "openings": 20,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏦",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_JKCM_74",
+    "company": "JK CEMENT",
+    "sector": "Cement",
+    "role": "Production Quality Intern",
+    "location": "Nimbahera, RAJASTHAN",
+    "min_qualification": "Diploma",
+    "course": "Chemical Engineering",
+    "skills_required": [
+      "Quality Testing",
+      "Kiln Operations",
+      "Raw Material Analysis",
+      "Safety Protocols"
+    ],
+    "openings": 8,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏗️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_BERP_75",
+    "company": "BERGER PAINTS",
+    "sector": "Chemical Industry",
+    "role": "Supply Chain Intern",
+    "location": "Howrah, WEST BENGAL",
+    "min_qualification": "Graduation",
+    "course": "B.Com/BBA",
+    "skills_required": [
+      "Logistics",
+      "Inventory Auditing",
+      "Vendor Management",
+      "Data Management"
+    ],
+    "openings": 12,
+    "stipend": 9000,
+    "duration": 6,
+    "logo": "🎨",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_ULTR_76",
+    "company": "ULTRATECH CEMENT",
+    "sector": "Cement",
+    "role": "Civil Engineering Intern",
+    "location": "Raipur, CHHATTISGARH",
+    "min_qualification": "Diploma",
+    "course": "Civil Engineering",
+    "skills_required": [
+      "Technical Services",
+      "Concrete Lab Testing",
+      "Construction Site Support",
+      "Customer Support"
+    ],
+    "openings": 15,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏗️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_TCSB_77",
+    "company": "TCS BPM",
+    "sector": "IT Services",
+    "role": "Service Desk Intern",
+    "location": "Indore, MADHYA PRADESH",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Problem Solving",
+      "Technical Communication",
+      "Ticketing Systems",
+      "Customer Handling"
+    ],
+    "openings": 40,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "📞",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_AUFI_78",
+    "company": "AU SMALL FINANCE BANK",
+    "sector": "Banking",
+    "role": "Gold Loan Operations",
+    "location": "Jodhpur, RAJASTHAN",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Gold Appraisal",
+      "Operational Compliance",
+      "Customer Service",
+      "Documentation"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏦",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HCLT_79",
+    "company": "HCL TECHNOLOGIES",
+    "sector": "IT & Software Development",
+    "role": "Software Engineering Intern",
+    "location": "Lucknow, UTTAR PRADESH",
+    "min_qualification": "Graduation",
+    "course": "B.Tech/BCA",
+    "skills_required": [
+      "Java/Python Basics",
+      "SQL",
+      "Agile Methodologies",
+      "Debugging"
+    ],
+    "openings": 20,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "💻",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_PAGE_80",
+    "company": "PAGE INDUSTRIES (JOCKEY)",
+    "sector": "FMCG",
+    "role": "Textile Production Intern",
+    "location": "Bangalore, KARNATAKA",
+    "min_qualification": "ITI",
+    "course": "Tailoring/Sewing Technology",
+    "skills_required": [
+      "Garment Construction",
+      "Quality Inspection",
+      "Machine Operation",
+      "Safety Compliance"
+    ],
+    "openings": 30,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🧵",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_ITC_101",
+    "company": "ITC LIMITED",
+    "sector": "FMCG",
+    "role": "Technical Intern",
+    "location": "Kapurthala, PUNJAB",
+    "min_qualification": "Graduation",
+    "course": "B.E./B.Tech Mechanical",
+    "skills_required": [
+      "Maintenance Management",
+      "Industrial Safety",
+      "Equipment Troubleshooting",
+      "FMCG Operations"
+    ],
+    "openings": 5,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏭",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_DABR_102",
+    "company": "DABUR INDIA LIMITED",
+    "sector": "FMCG",
+    "role": "Merchandiser",
+    "location": "Ludhiana, PUNJAB",
+    "min_qualification": "12th",
+    "course": "Any",
+    "skills_required": [
+      "Sales & Marketing",
+      "Inventory Management",
+      "Visual Merchandising",
+      "Communication"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🌿",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_TRID_103",
+    "company": "TRIDENT LIMITED",
+    "sector": "Textiles",
+    "role": "Production Planning Intern",
+    "location": "Barnala, PUNJAB",
+    "min_qualification": "Diploma",
+    "course": "Textile Engineering",
+    "skills_required": [
+      "Quality Control",
+      "Lean Manufacturing",
+      "Process Improvement",
+      "Teamwork"
+    ],
+    "openings": 15,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🧵",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_VERK_104",
+    "company": "VERKA (MILKFED)",
+    "sector": "Food Processing",
+    "role": "Dairy Technologist Intern",
+    "location": "Mohali, PUNJAB",
+    "min_qualification": "Graduation",
+    "course": "B.Tech Food Technology",
+    "skills_required": [
+      "Quality Assurance",
+      "Pasteurization Processes",
+      "Lab Testing",
+      "HACCP Compliance"
+    ],
+    "openings": 8,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🥛",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HDFC_105",
+    "company": "HDFC BANK",
+    "sector": "Banking",
+    "role": "Agri-Loan Officer Intern",
+    "location": "Bathinda, PUNJAB",
+    "min_qualification": "Graduation",
+    "course": "B.Sc Agriculture",
+    "skills_required": [
+      "Rural Banking",
+      "Credit Assessment",
+      "Farmer Engagement",
+      "Communication"
+    ],
+    "openings": 12,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏦",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_IOCL_106",
+    "company": "INDIAN OIL",
+    "sector": "Oil & Gas",
+    "role": "LPG Operations Intern",
+    "location": "Jalandhar, PUNJAB",
+    "min_qualification": "Diploma",
+    "course": "Mechanical Engineering",
+    "skills_required": [
+      "Safety Standards",
+      "Supply Chain Management",
+      "Asset Maintenance",
+      "Reporting"
+    ],
+    "openings": 6,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⛽",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_AMBU_107",
+    "company": "AMBUJA CEMENTS",
+    "sector": "Construction",
+    "role": "Civil Site Assistant",
+    "location": "Ropar, PUNJAB",
+    "min_qualification": "Diploma",
+    "course": "Civil Engineering",
+    "skills_required": [
+      "Construction Supervision",
+      "Material Testing",
+      "AutoCAD Basics",
+      "Site Safety"
+    ],
+    "openings": 5,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🧱",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_RELI_108",
+    "company": "RELIANCE RETAIL",
+    "sector": "Retail",
+    "role": "Store Associate Intern",
+    "location": "Amritsar, PUNJAB",
+    "min_qualification": "12th",
+    "course": "Any",
+    "skills_required": [
+      "Customer Handling",
+      "Inventory Management",
+      "Digital Billing",
+      "Merchandising"
+    ],
+    "openings": 25,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🛍️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_TATA_109",
+    "company": "TATA MOTORS",
+    "sector": "Automotive",
+    "role": "Service Technician Intern",
+    "location": "Patiala, PUNJAB",
+    "min_qualification": "ITI",
+    "course": "Motor Mechanic",
+    "skills_required": [
+      "Vehicle Diagnostics",
+      "Engine Repair",
+      "Tool Handling",
+      "Safety Compliance"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🚗",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_ICIC_110",
+    "company": "ICICI BANK",
+    "sector": "Banking",
+    "role": "Relationship Manager Intern",
+    "location": "Chandigarh, PUNJAB",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Sales",
+      "Customer Retention",
+      "Financial Products",
+      "Networking"
+    ],
+    "openings": 20,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏦",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_NFL_111",
+    "company": "NATIONAL FERTILIZERS LTD",
+    "sector": "Chemicals",
+    "role": "Plant Operations Intern",
+    "location": "Nangal, PUNJAB",
+    "min_qualification": "Diploma",
+    "course": "Chemical Engineering",
+    "skills_required": [
+      "Process Control",
+      "Industrial Safety",
+      "Maintenance",
+      "Data Logging"
+    ],
+    "openings": 4,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🌱",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_JUBI_112",
+    "company": "JUBILANT FOODWORKS",
+    "sector": "Food Services",
+    "role": "Store Operations Intern",
+    "location": "Pathankot, PUNJAB",
+    "min_qualification": "12th",
+    "course": "Any",
+    "skills_required": [
+      "Quick Service Restaurant (QSR) Ops",
+      "Customer Service",
+      "Hygiene Standards",
+      "Teamwork"
+    ],
+    "openings": 12,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🍕",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_AXIS_113",
+    "company": "AXIS BANK",
+    "sector": "Banking",
+    "role": "Operations Assistant",
+    "location": "Hoshiarpur, PUNJAB",
+    "min_qualification": "Graduation",
+    "course": "B.Com",
+    "skills_required": [
+      "Documentation",
+      "KYC Processing",
+      "Data Entry",
+      "Banking Software"
+    ],
+    "openings": 8,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏦",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_SWIG_114",
+    "company": "SWIGGY (INSTAMART)",
+    "sector": "Logistics",
+    "role": "Dark Store Executive",
+    "location": "Zirakpur, PUNJAB",
+    "min_qualification": "12th",
+    "course": "Any",
+    "skills_required": [
+      "Order Picking",
+      "Inventory Tracking",
+      "Route Optimization",
+      "Efficiency"
+    ],
+    "openings": 15,
+    "stipend": 9000,
+    "duration": 6,
+    "logo": "🥕",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_WIPR_115",
+    "company": "WIPRO",
+    "sector": "IT",
+    "role": "Technical Support Intern",
+    "location": "Mohali, PUNJAB",
+    "min_qualification": "Graduation",
+    "course": "BCA/B.Sc IT",
+    "skills_required": [
+      "Hardware Troubleshooting",
+      "Networking Basics",
+      "Communication",
+      "Problem Solving"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "💻",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HERO_116",
+    "company": "HERO CYCLES",
+    "sector": "Manufacturing",
+    "role": "Assembly Line Intern",
+    "location": "Ludhiana, PUNJAB",
+    "min_qualification": "ITI",
+    "course": "Fitter",
+    "skills_required": [
+      "Mechanical Assembly",
+      "Precision Tools",
+      "Safety Management",
+      "Workplace Discipline"
+    ],
+    "openings": 20,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🚲",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_SBI_117",
+    "company": "SBI LIFE",
+    "sector": "Insurance",
+    "role": "Sales Consultant Intern",
+    "location": "Moga, PUNJAB",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Financial Planning",
+      "Sales Strategy",
+      "Networking",
+      "Product Pitching"
+    ],
+    "openings": 5,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🛡️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_APOL_118",
+    "company": "APOLLO TYRES",
+    "sector": "Automotive",
+    "role": "Quality Inspector Intern",
+    "location": "Jalandhar, PUNJAB",
+    "min_qualification": "Diploma",
+    "course": "Mechanical Engineering",
+    "skills_required": [
+      "Product Inspection",
+      "Testing Standards",
+      "Defect Analysis",
+      "Reporting"
+    ],
+    "openings": 6,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🛞",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_PEPS_119",
+    "company": "PEPSICO",
+    "sector": "FMCG",
+    "role": "Sales & Distribution Intern",
+    "location": "Sangrur, PUNJAB",
+    "min_qualification": "Graduation",
+    "course": "BBA/B.Com",
+    "skills_required": [
+      "Market Mapping",
+      "Dealer Management",
+      "Target Achievement",
+      "Communication"
+    ],
+    "openings": 8,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🥤",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HCLT_120",
+    "company": "HCL TECH",
+    "sector": "IT",
+    "role": "IT Operations Intern",
+    "location": "Amritsar, PUNJAB",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Data Entry",
+      "System Monitoring",
+      "Technical Support",
+      "Communication"
+    ],
+    "openings": 12,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "💻",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_PLNG_02",
+    "company": "PETRONET LNG LIMITED",
+    "sector": "Oil, Gas & Energy",
+    "role": "Maintenance Instrumentation DHJ",
+    "location": "Bharuch, GUJARAT",
+    "min_qualification": "ITI",
+    "course": "Instrument Mechanic",
+    "skills_required": [
+      "Instrument Calibration",
+      "Basics of Instrumentation Engineering",
+      "Technical Troubleshooting",
+      "Safety Standards"
+    ],
+    "openings": 1,
+    "stipend": 9000,
+    "duration": 6,
+    "logo": "🏗️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_MSIL_03",
+    "company": "MARUTI SUZUKI INDIA LIMITED",
+    "sector": "Automotive",
+    "role": "Assistant Production Supervisor",
+    "location": "Gurgaon, HARYANA",
+    "min_qualification": "Diploma",
+    "course": "Mechanical Engineering",
+    "skills_required": [
+      "Lean Manufacturing",
+      "5S Methodology",
+      "Production Planning",
+      "Quality Inspection"
+    ],
+    "openings": 25,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🚗",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HDFC_04",
+    "company": "HDFC BANK LIMITED",
+    "sector": "Banking & Financial Services",
+    "role": "Branch Banking Intern",
+    "location": "Mumbai, MAHARASHTRA",
+    "min_qualification": "Graduation",
+    "course": "Bachelor of Commerce",
+    "skills_required": [
+      "Banking Operations",
+      "KYC Compliance",
+      "Customer Service",
+      "Financial Literacy"
+    ],
+    "openings": 100,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏦",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_TATA_05",
+    "company": "TATA MOTORS LIMITED",
+    "sector": "Automotive",
+    "role": "Quality Control Intern",
+    "location": "Pune, MAHARASHTRA",
+    "min_qualification": "Diploma",
+    "course": "Automobile Engineering",
+    "skills_required": [
+      "Quality Assurance",
+      "Precision Measurement",
+      "Engine Components",
+      "Problem Solving"
+    ],
+    "openings": 15,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🚛",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_RELI_06",
+    "company": "RELIANCE INDUSTRIES LIMITED",
+    "sector": "FMCG",
+    "role": "Supply Chain Assistant",
+    "location": "Navi Mumbai, MAHARASHTRA",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Logistics Management",
+      "Warehouse Operations",
+      "Microsoft Excel",
+      "Inventory Tracking"
+    ],
+    "openings": 40,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "📦",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_ONGC_07",
+    "company": "ONGC",
+    "sector": "Oil, Gas & Energy",
+    "role": "Geology Intern",
+    "location": "Dehradun, UTTARAKHAND",
+    "min_qualification": "Post Graduation",
+    "course": "M.Sc Geology",
+    "skills_required": [
+      "Geophysical Survey",
+      "Data Analysis",
+      "Rock Mechanics",
+      "Environmental Mapping"
+    ],
+    "openings": 5,
+    "stipend": 9000,
+    "duration": 6,
+    "logo": "💎",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_AXIS_08",
+    "company": "AXIS BANK",
+    "sector": "Banking & Financial Services",
+    "role": "Sales Executive Intern",
+    "location": "Hyderabad, TELANGANA",
+    "min_qualification": "Graduation",
+    "course": "BBA",
+    "skills_required": [
+      "Direct Sales",
+      "Client Acquisition",
+      "Communication",
+      "Financial Markets"
+    ],
+    "openings": 60,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "💳",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_LT_09",
+    "company": "LARSEN & TOUBRO LIMITED",
+    "sector": "Construction",
+    "role": "Site Engineering Assistant",
+    "location": "Chennai, TAMIL NADU",
+    "min_qualification": "Diploma",
+    "course": "Civil Engineering",
+    "skills_required": [
+      "AutoCAD",
+      "Surveying",
+      "Structural Drawing",
+      "Quantity Estimation"
+    ],
+    "openings": 20,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏗️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_BRIT_10",
+    "company": "BRITANNIA INDUSTRIES",
+    "sector": "FMCG",
+    "role": "Production Line Intern",
+    "location": "Kolkata, WEST BENGAL",
+    "min_qualification": "ITI",
+    "course": "Food Processing",
+    "skills_required": [
+      "Machine Operation",
+      "Hygiene Standards",
+      "Packaging",
+      "Mechanical Maintenance"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🍪",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_ICICI_11",
+    "company": "ICICI BANK",
+    "sector": "Banking & Financial Services",
+    "role": "Wealth Management Intern",
+    "location": "Delhi, DELHI",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Portfolio Management",
+      "Mutual Funds",
+      "Client Advisory",
+      "Market Trends"
+    ],
+    "openings": 30,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "📉",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_JSW_12",
+    "company": "JSW STEEL",
+    "sector": "Manufacturing",
+    "role": "Metallurgy Intern",
+    "location": "Bellary, KARNATAKA",
+    "min_qualification": "Diploma",
+    "course": "Metallurgical Engineering",
+    "skills_required": [
+      "Blast Furnace Operations",
+      "Quality Testing",
+      "Material Science",
+      "Plant Monitoring"
+    ],
+    "openings": 8,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🔥",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_BAJA_13",
+    "company": "BAJAJ AUTO",
+    "sector": "Automotive",
+    "role": "Assembly Line Associate",
+    "location": "Aurangabad, MAHARASHTRA",
+    "min_qualification": "ITI",
+    "course": "Mechanic Motor Vehicle",
+    "skills_required": [
+      "Engine Assembly",
+      "Torque Tools",
+      "Quality Checks",
+      "Technical Drawing"
+    ],
+    "openings": 50,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🏍️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_GENP_14",
+    "company": "GENPACT",
+    "sector": "IT & Software Development",
+    "role": "Data Analyst Intern",
+    "location": "Noida, UTTAR PRADESH",
+    "min_qualification": "Graduation",
+    "course": "BCA/B.Sc IT",
+    "skills_required": [
+      "SQL",
+      "Data Visualization",
+      "Python Basics",
+      "Logical Reasoning"
+    ],
+    "openings": 15,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "💻",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HPCL_15",
+    "company": "HPCL",
+    "sector": "Oil, Gas & Energy",
+    "role": "Operations Assistant",
+    "location": "Visakhapatnam, ANDHRA PRADESH",
+    "min_qualification": "Diploma",
+    "course": "Chemical Engineering",
+    "skills_required": [
+      "Refinery Process",
+      "Safety Management",
+      "Unit Operations",
+      "P&ID Interpretation"
+    ],
+    "openings": 12,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⛽",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_APOL_16",
+    "company": "APOLLO TYRES",
+    "sector": "Automotive",
+    "role": "Maintenance Intern",
+    "location": "Kochi, KERALA",
+    "min_qualification": "ITI",
+    "course": "Electrician",
+    "skills_required": [
+      "Electrical Wiring",
+      "Panel Maintenance",
+      "Circuit Diagnosis",
+      "Preventive Maintenance"
+    ],
+    "openings": 5,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🛞",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_TCS_17",
+    "company": "TATA CONSULTANCY SERVICES",
+    "sector": "IT & Software Development",
+    "role": "Infrastructure Support Intern",
+    "location": "Bhubaneswar, ODISHA",
+    "min_qualification": "Graduation",
+    "course": "B.Sc/BCA",
+    "skills_required": [
+      "Networking Basics",
+      "Hardware Troubleshooting",
+      "Operating Systems",
+      "Technical Support"
+    ],
+    "openings": 20,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🌐",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_CUMM_18",
+    "company": "CUMMINS INDIA",
+    "sector": "Industrial Manufacturing",
+    "role": "Engine Test Intern",
+    "location": "Pune, MAHARASHTRA",
+    "min_qualification": "Diploma",
+    "course": "Mechanical Engineering",
+    "skills_required": [
+      "Engine Testing",
+      "Data Logging",
+      "Thermodynamics",
+      "Sensor Calibration"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⚙️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_MUT_19",
+    "company": "MUTHOOT FINANCE",
+    "sector": "Banking & Financial Services",
+    "role": "Gold Loan Assistant",
+    "location": "Jaipur, RAJASTHAN",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Cash Management",
+      "Gold Appraisal",
+      "Customer Engagement",
+      "Documentation"
+    ],
+    "openings": 25,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🥇",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_MARI_20",
+    "company": "MARICO LIMITED",
+    "sector": "FMCG",
+    "role": "Market Research Intern",
+    "location": "Ahmedabad, GUJARAT",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Consumer Insights",
+      "Field Surveys",
+      "Questionnaire Design",
+      "Trend Analysis"
+    ],
+    "openings": 8,
+    "stipend": 9000,
+    "duration": 6,
+    "logo": "🥥",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_APLO_21",
+    "company": "APOLLO HOSPITALS",
+    "sector": "Healthcare",
+    "role": "Patient Care Coordinator",
+    "location": "Hyderabad, TELANGANA",
+    "min_qualification": "Graduation",
+    "course": "B.Sc Nursing / Biology",
+    "skills_required": [
+      "Patient Relationship Management",
+      "Medical Terminology",
+      "Empathy",
+      "Hospital Admin"
+    ],
+    "openings": 15,
+    "stipend": 9000,
+    "duration": 6,
+    "logo": "🏥",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_AJIO_22",
+    "company": "RELIANCE RETAIL (AJIO)",
+    "sector": "E-commerce",
+    "role": "Fashion Merchandising Intern",
+    "location": "Bangalore, KARNATAKA",
+    "min_qualification": "Graduation",
+    "course": "Fashion Designing",
+    "skills_required": [
+      "Trend Analysis",
+      "Vendor Coordination",
+      "Catalog Management",
+      "Visual Merchandising"
+    ],
+    "openings": 30,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "👗",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_INDG_23",
+    "company": "INDIGO AIRLINES",
+    "sector": "Aviation",
+    "role": "Ground Staff Intern",
+    "location": "Delhi, DELHI",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Customer Service",
+      "Crisis Management",
+      "Baggage Handling",
+      "Communication"
+    ],
+    "openings": 50,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "✈️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_SBIL_24",
+    "company": "SBI LIFE INSURANCE",
+    "sector": "Insurance",
+    "role": "Insurance Consultant Intern",
+    "location": "Lucknow, UTTAR PRADESH",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Risk Assessment",
+      "Financial Planning",
+      "Sales Strategy",
+      "Policy Knowledge"
+    ],
+    "openings": 40,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🛡️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_ZOM_25",
+    "company": "ZOMATO HYPERPURE",
+    "sector": "Logistics",
+    "role": "Warehouse Quality Intern",
+    "location": "Gurgaon, HARYANA",
+    "min_qualification": "Graduation",
+    "course": "Food Science/B.Com",
+    "skills_required": [
+      "Inventory Control",
+      "Quality Inspection",
+      "FSSAI Guidelines",
+      "Supply Chain"
+    ],
+    "openings": 20,
+    "stipend": 9000,
+    "duration": 6,
+    "logo": "🍅",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_WIP_26",
+    "company": "WIPRO LIMITED",
+    "sector": "IT & Software Development",
+    "role": "Cybersecurity Associate",
+    "location": "Pune, MAHARASHTRA",
+    "min_qualification": "Graduation",
+    "course": "BCA/B.Sc CS",
+    "skills_required": [
+      "Network Security",
+      "Threat Intelligence",
+      "Vulnerability Assessment",
+      "Firewalls"
+    ],
+    "openings": 12,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🛡️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_AMB_27",
+    "company": "AMBUJA CEMENTS",
+    "sector": "Construction Materials",
+    "role": "Civil Site Intern",
+    "location": "Chandrapur, MAHARASHTRA",
+    "min_qualification": "Diploma",
+    "course": "Civil Engineering",
+    "skills_required": [
+      "Concrete Technology",
+      "Structural Testing",
+      "Site Supervision",
+      "Project Estimation"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🧱",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_NTPC_28",
+    "company": "NTPC LIMITED",
+    "sector": "Oil, Gas & Energy",
+    "role": "Renewable Energy Assistant",
+    "location": "Kutch, GUJARAT",
+    "min_qualification": "Diploma",
+    "course": "Electrical Engineering",
+    "skills_required": [
+      "Solar Maintenance",
+      "Power Grid Basics",
+      "Sustainability",
+      "Electrical Safety"
+    ],
+    "openings": 25,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "☀️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_ITC_29",
+    "company": "ITC LIMITED",
+    "sector": "FMCG",
+    "role": "Agri-Business Intern",
+    "location": "Guntur, ANDHRA PRADESH",
+    "min_qualification": "Graduation",
+    "course": "B.Sc Agriculture",
+    "skills_required": [
+      "Crop Management",
+      "Farmer Engagement",
+      "Procurement",
+      "Quality Grading"
+    ],
+    "openings": 15,
+    "stipend": 9000,
+    "duration": 6,
+    "logo": "🌾",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_MAH_30",
+    "company": "MAHINDRA & MAHINDRA",
+    "sector": "Automotive",
+    "role": "EV Technician Intern",
+    "location": "Chennai, TAMIL NADU",
+    "min_qualification": "ITI",
+    "course": "Electrician",
+    "skills_required": [
+      "Battery Management",
+      "EV Diagnostics",
+      "Wiring Harness",
+      "Safety Protocols"
+    ],
+    "openings": 30,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "⚡",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_TCS_31",
+    "company": "TCS iON",
+    "sector": "Education",
+    "role": "Digital Assessment Intern",
+    "location": "Kolkata, WEST BENGAL",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Content Moderation",
+      "LMS Operations",
+      "Digital Literacy",
+      "Project Management"
+    ],
+    "openings": 45,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🎓",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HUL_32",
+    "company": "HINDUSTAN UNILEVER",
+    "sector": "FMCG",
+    "role": "Sales Operations Intern",
+    "location": "Indore, MADHYA PRADESH",
+    "min_qualification": "Graduation",
+    "course": "B.Com/BBA",
+    "skills_required": [
+      "Distributor Management",
+      "Sales Tracking",
+      "Market Intelligence",
+      "Retail Audit"
+    ],
+    "openings": 20,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🧼",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HDFE_33",
+    "company": "HDFC ERGO",
+    "sector": "Insurance",
+    "role": "Claims Processing Intern",
+    "location": "Mumbai, MAHARASHTRA",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Documentation Review",
+      "Insurance Laws",
+      "Analytical Skills",
+      "Data Verification"
+    ],
+    "openings": 18,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "📑",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_VOLT_34",
+    "company": "VOLTAS LIMITED",
+    "sector": "Consumer Electronics",
+    "role": "HVAC Service Intern",
+    "location": "Ahmedabad, GUJARAT",
+    "min_qualification": "ITI",
+    "course": "RAC Mechanic",
+    "skills_required": [
+      "AC Maintenance",
+      "Troubleshooting",
+      "Gas Charging",
+      "Installation"
+    ],
+    "openings": 12,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "❄️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_JSWE_35",
+    "company": "JSW ENERGY",
+    "sector": "Oil, Gas & Energy",
+    "role": "Hydro Power Intern",
+    "location": "Shimla, HIMACHAL PRADESH",
+    "min_qualification": "Diploma",
+    "course": "Mechanical Engineering",
+    "skills_required": [
+      "Turbine Operations",
+      "Dam Safety",
+      "Preventive Maintenance",
+      "Technical Reporting"
+    ],
+    "openings": 6,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "💧",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_CONC_36",
+    "company": "CONCOR",
+    "sector": "Logistics",
+    "role": "Terminal Operations Intern",
+    "location": "Nagpur, MAHARASHTRA",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Logistics Documentation",
+      "Container Tracking",
+      "Safety Supervision",
+      "Data Entry"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🚢",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_AIRI_37",
+    "company": "AIR INDIA",
+    "sector": "Aviation",
+    "role": "Cabin Crew Safety Intern",
+    "location": "Mumbai, MAHARASHTRA",
+    "min_qualification": "Graduation",
+    "course": "Any Degree",
+    "skills_required": [
+      "Safety Procedures",
+      "First Aid",
+      "Hospitality Management",
+      "Teamwork"
+    ],
+    "openings": 25,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🛫",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_DRRD_38",
+    "company": "DR. REDDY’S LABS",
+    "sector": "Pharma",
+    "role": "Pharma Production Intern",
+    "location": "Baddi, HIMACHAL PRADESH",
+    "min_qualification": "Graduation",
+    "course": "B.Pharm",
+    "skills_required": [
+      "GMP Standards",
+      "Lab Instrumentation",
+      "Quality Assurance",
+      "Formulation"
+    ],
+    "openings": 15,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "💊",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_LODH_39",
+    "company": "LODHA GROUP",
+    "sector": "Real Estate",
+    "role": "Sales Gallery Intern",
+    "location": "Thane, MAHARASHTRA",
+    "min_qualification": "Graduation",
+    "course": "BBA/MBA",
+    "skills_required": [
+      "High-end Sales",
+      "Customer Engagement",
+      "Property Presentation",
+      "Negotiation"
+    ],
+    "openings": 10,
+    "stipend": 9000,
+    "duration": 6,
+    "logo": "🏙️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
+    "id": "P26_HNYW_40",
+    "company": "HONEYWELL",
+    "sector": "IT & Software Development",
+    "role": "Industrial IoT Intern",
+    "location": "Hyderabad, TELANGANA",
+    "min_qualification": "Graduation",
+    "course": "B.E./B.Tech",
+    "skills_required": [
+      "IoT Basics",
+      "Data Analysis",
+      "Embedded Systems",
+      "Sensors"
+    ],
+    "openings": 8,
+    "stipend": 9000,
+    "duration": 12,
+    "logo": "🛰️",
+    "link": "https://pminternship.mca.gov.in"
+  },
+  {
     "id": "P1_01",
     "company": "Jain SAK & Co",
     "sector": "General Business & Management",
@@ -9102,5 +11102,4 @@
     "logo": "\ud83d\udcb0",
     "link": "https://internshala.com/internship/detail/business-development-internship-in-bangalore-at-the-admission-company1775299457"
   }
-
 ]

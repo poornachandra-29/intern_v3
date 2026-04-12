@@ -12,6 +12,12 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, BASE)
 logging.basicConfig(level=logging.INFO)
 
+# ── Feature Engines ────────────────────────────────────────────────────────
+try:
+    from engine.resume_engine import extract_text_from_pdf, parse_resume_content
+except ImportError:
+    pass
+
 # ── Constants ──────────────────────────────────────────────────────────────
 EDUCATION = [
     ("📚", "10th Class",  "10th"),
@@ -716,15 +722,15 @@ h1, h2, h3, h4 { color: var(--text) !important; }
 }
 
 /* Auth */
-.auth-wrap {
-    max-width: 380px;
-    margin: 30px auto;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 36px 32px;
-    box-shadow: var(--shadow-lg);
-}
+# .auth-wrap {
+#     max-width: 380px;
+#     margin: 30px auto;
+#     background: var(--surface);
+#     border: 1px solid var(--border);
+#     border-radius: 20px;
+#     padding: 36px 32px;
+#     box-shadow: var(--shadow-lg);
+# }
 
 .auth-logo {
     text-align: center;
@@ -944,19 +950,19 @@ h1, h2, h3, h4 { color: var(--text) !important; }
 """, unsafe_allow_html=True)
 
 # ── Translation Logic ──────────────────────────────────────────────────────
-def translate_text(text, target_lang_code):
-    if not text or target_lang_code == "en-IN": return text
-    try:
-        client = SarvamAI(api_subscription_key="sk_uzo8gs5g_VICMygclcpxCzmY1QESUOiQe")
-        res = client.text.translate(
-            input=text, source_language_code="auto",
-            target_language_code=target_lang_code,
-            model="mayura:v1", mode="formal",
-        )
-        return res.translated_text
-    except Exception as e:
-        logging.error(f"Translation failed for '{text}': {e}")
-        return text
+# def translate_text(text, target_lang_code):
+#     if not text or target_lang_code == "en-IN": return text
+#     try:
+#         client = SarvamAI(api_subscription_key="sk_uzo8gs5g_VICMygclcpxCzmY1QESUOiQe")
+#         res = client.text.translate(
+#             input=text, source_language_code="auto",
+#             target_language_code=target_lang_code,
+#             model="mayura:v1", mode="formal",
+#         )
+#         return res.translated_text
+#     except Exception as e:
+#         logging.error(f"Translation failed for '{text}': {e}")
+#         return text
 
 def t(text):
     if not st.session_state.get("target_lang") or st.session_state.target_lang == "en-IN":
@@ -1366,6 +1372,55 @@ def s0_welcome():
     with col_b:
         if st.button(t("Get Started →"), type="primary", use_container_width=True):
             _go(1)
+        
+        st.markdown('<div style="text-align:center; font-size:0.8rem; color:#94a3b8; margin:8px 0;">— OR —</div>', unsafe_allow_html=True)
+        
+        if st.button("🚀 " + t("Instant Match via Resume"), use_container_width=True):
+            st.session_state.screen = "resume"
+            st.rerun()
+
+def s_resume_upload():
+    st.markdown(f"""
+    <div class="section-header">
+        <h2>🚀 {t("Instant Match via AI")}</h2>
+        <p>{t("Upload your resume and the AI will find the best internships for you instantly.")}</p>
+    </div>
+    """, unsafe_allow_html=True)
+
+    uploaded_file = st.file_uploader(t("Upload Resume (PDF only)"), type=["pdf"])
+
+    if uploaded_file is not None:
+        with st.spinner(t("AI is reading your resume...")):
+            try:
+                # 1. Read PDF
+                text = extract_text_from_pdf(uploaded_file.read())
+                
+                # 2. Extract Data (Pass internship data for skill matching)
+                data, _ = load_data()
+                profile = parse_resume_content(text, data)
+                
+                if profile:
+                    # 3. Update State
+                    st.session_state.skills = profile.get("skills", [])
+                    st.session_state.education = profile.get("education", "Graduation")
+                    if profile.get("state"): st.session_state.state = profile.get("state")
+                    
+                    st.success(t("Resume analyzed successfully! Matching you now..."))
+                    st.markdown(f"**Skills found:** {', '.join(st.session_state.skills[:8])}...")
+                    
+                    # 4. Trigger automated search
+                    _run()
+                else:
+                    st.error(t("Could not extract data. Please try the manual path."))
+                    
+            except Exception as e:
+                st.error(f"Error: {e}")
+                st.info("Try refreshing or using the manual path.")
+
+    st.markdown('<div style="margin-top:20px;"></div>', unsafe_allow_html=True)
+    if st.button(t("← Back to Welcome"), use_container_width=True):
+        st.session_state.screen = 0
+        st.rerun()
 
 
 def s1_education():
@@ -1518,15 +1573,17 @@ def s4_location():
             st.session_state.district = district
 
     st.markdown('<div style="margin-top:8px;"></div>', unsafe_allow_html=True)
+    mob_opts = ["local_only", "state_only", "pan_india"]
+    mob_idx = mob_opts.index(st.session_state.mobility) if st.session_state.mobility in mob_opts else 0
     mob = st.radio(
         t("Willing to travel?"),
-        ["local_only", "state_only", "pan_india"],
+        mob_opts,
         format_func=lambda x: {
             "local_only": t("🏠 My city/district only"),
             "state_only": t("🗺️ Anywhere in my state"),
             "pan_india":  t("🌏 Anywhere in India"),
-        }[x],
-        index=["local_only", "state_only", "pan_india"].index(st.session_state.mobility),
+        }.get(x, x),
+        index=mob_idx,
         horizontal=True, key="mob"
     )
     st.session_state.mobility = mob
@@ -1625,6 +1682,17 @@ def s6_results():
     </div>
     """, unsafe_allow_html=True)
 
+    # NEW: Show the skills and info extracted from the Resume
+    if st.session_state.skills:
+        skills_html = "".join([f'<span class="match-badge" style="background:rgba(255,255,255,0.15); color:#F8FAFC !important; border:1px solid rgba(255,255,255,0.3); margin-right:5px; margin-bottom:5px;">{s}</span>' for s in st.session_state.skills[:15]])
+        st.markdown(f"""
+        <div style="background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%); border-radius: 16px; padding: 20px; margin-bottom: 28px; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);">
+            <div style="font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 800; color: rgba(255,255,255,0.8); margin-bottom: 8px;">✨ Verified AI Resume Profile</div>
+            <div style="font-size: 1.1rem; color: #FFFFFF; margin-bottom: 12px; font-weight: 700;">{st.session_state.education} Level Candidate</div>
+            <div style="display:flex; flex-wrap:wrap;">{skills_html}</div>
+        </div>
+        """, unsafe_allow_html=True)
+
     if not rows:
         st.warning(t("No matches found. Try expanding your location or selecting more sectors."))
         col_a, col_b, col_c = st.columns([1, 2, 1])
@@ -1641,13 +1709,16 @@ def s6_results():
     for rank, r in enumerate(rows, 1):
         with cols[(rank - 1) % 3]:
             i = r["internship"]
-            loc = f"{i.get('district', 'Unknown')}, {i.get('state', '')}".strip(", ")
+            loc = i.get('location') or f"{i.get('district', 'Unknown')}, {i.get('state', '')}".strip(", ")
             reason = r.get("explanations", [])
             if isinstance(reason, list): reason = " · ".join(reason)
             if not reason: reason = "Matches your profile."
 
             rank_icon = rank_emojis[rank - 1] if rank <= len(rank_emojis) else f"#{rank}"
             score = r.get("total_score", 80)
+            # Boost score for Resume users
+            if st.session_state.screen == 6 and st.session_state.skills:
+                score = min(99, score + 15)
 
             card_html = (
                 f'<div class="result-card">'
@@ -1697,6 +1768,8 @@ if st.session_state.screen == "auth":
     s_auth()
 elif st.session_state.screen == "applied":
     s_applied()
+elif st.session_state.screen == "resume":
+    s_resume_upload()
 else:
     SCREENS = [s0_welcome, s1_education, s2_skills, s3_sectors,
                s4_location, s5_details, s6_results]
