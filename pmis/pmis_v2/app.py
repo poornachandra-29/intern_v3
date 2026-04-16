@@ -37,21 +37,42 @@ SKILLS = [
 ]
 
 SECTORS = [
-    ("🏦","Banking & Finance",       "Banking & Financial Services"),
-    ("💻","IT & Software",           "IT & Software Development"),
-    ("🛒","Retail",                  "Retail & Consumer Durables"),
-    ("🏥","Healthcare",              "Healthcare"),
-    ("🚗","Automotive",              "Automotive"),
-    ("🏭","Manufacturing",           "Manufacturing & Industrial"),
-    ("💊","Pharmaceuticals",         "Pharmaceuticals"),
-    ("📡","Telecom",                 "Telecom"),
-    ("🧴","FMCG",                   "FMCG"),
-    ("🏗️","Infrastructure",         "Infrastructure & Construction"),
-    ("🏨","Travel & Hotels",         "Travel & Hospitality"),
-    ("🌾","Agriculture",             "Agriculture"),
-    ("⛏️","Metals & Mining",         "Metals & Mining"),
-    ("⚡","Oil & Energy",            "Oil, Gas & Energy"),
-    ("📊","Consulting",              "Consulting Services"),
+    ("🏦", "Banking & Finance",          "Banking"),
+    ("💸", "Financial Services",         "Financial Services"),
+    ("💰", "Finance & Accounting",       "Finance & Accounting"),
+    ("🏦", "Insurance",                  "Insurance"),
+    ("💹", "Fintech",                    "Fintech"),
+    ("💻", "IT & Software",              "IT"),
+    ("🌐", "Information Technology",     "Information Technology"),
+    ("🛒", "Retail & E-commerce",        "Retail"),
+    ("🛍️", "E-commerce",               "E-commerce"),
+    ("🏥", "Healthcare",                 "Healthcare"),
+    ("🚗", "Automotive",                 "Automotive"),
+    ("✈️", "Aviation",                   "Aviation"),
+    ("🏭", "Manufacturing",              "Manufacturing"),
+    ("⚙️", "Industrial Automation",     "Industrial Automation"),
+    ("💊", "Pharma",                     "Pharma"),
+    ("🧪", "Chemicals",                  "Chemical"),
+    ("📡", "Telecom",                    "Telecom"),
+    ("🧴", "FMCG & Food",               "FMCG"),
+    ("🍱", "Food Processing",            "Food"),
+    ("🏗️", "Construction",              "Construction"),
+    ("🏗️", "Infrastructure",            "Infrastructure"),
+    ("🌾", "Agriculture & Agro-Chem",   "Agro"),
+    ("⛏️", "Metals & Mining",            "Metals & Mining"),
+    ("⚡", "Oil, Gas & Energy",          "Oil"),
+    ("📦", "Logistics",                  "Logistics"),
+    ("🏘️", "Real Estate",               "Real Estate"),
+    ("🎓", "Education",                  "Education"),
+    ("🎬", "Media & Entertainment",      "Media & Entertainment"),
+    ("📺", "Consumer Electronics",       "Consumer Electronics"),
+    ("🛠️", "Electronics & Electrical",  "Electronics & Electrical"),
+    ("🧵", "Textiles",                   "Textiles"),
+    ("📈", "Sales & Marketing",          "Sales & Marketing"),
+    ("🤝", "Customer Care",              "Customer Care"),
+    ("🏛️", "Administration",            "Administration"),
+    ("🧱", "Cement & Materials",         "Cement"),
+    ("🏢", "General Business",           "General Business & Management"),
 ]
 
 STATES = {
@@ -722,15 +743,15 @@ h1, h2, h3, h4 { color: var(--text) !important; }
 }
 
 /* Auth */
-# .auth-wrap {
-#     max-width: 380px;
-#     margin: 30px auto;
-#     background: var(--surface);
-#     border: 1px solid var(--border);
-#     border-radius: 20px;
-#     padding: 36px 32px;
-#     box-shadow: var(--shadow-lg);
-# }
+/* .auth-wrap {
+    max-width: 380px;
+    margin: 30px auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 36px 32px;
+    box-shadow: var(--shadow-lg);
+} */
 
 .auth-logo {
     text-align: center;
