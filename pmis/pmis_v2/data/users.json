@@ -16,5 +16,17 @@
     "password": "1234",
     "email": "ppc@gmail.com",
     "full_name": "poorna"
+  },
+  {
+    "username": "jash1",
+    "password": "234",
+    "email": "jash@gmail.com",
+    "full_name": "jash"
+  },
+  {
+    "username": "star",
+    "password": "poorna@123",
+    "email": "pornaaaaa@gmail.com",
+    "full_name": "start citizen"
   }
 ]

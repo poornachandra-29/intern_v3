@@ -54,5 +54,12 @@
     "company": "RELIANCE INDUSTRIES LIMITED",
     "location": "Krishna, ANDHRA PRADESH",
     "date": "2026-04-10"
+  },
+  {
+    "username": "star",
+    "internship_title": "Python Development",
+    "company": "CyberFrat",
+    "location": "Jaipur",
+    "date": "2026-04-10"
   }
 ]
